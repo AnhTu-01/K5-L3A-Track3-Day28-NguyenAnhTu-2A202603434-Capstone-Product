@@ -3,24 +3,24 @@
     "same_manifest": true,
     "contracts_all_pass": false,
     "poison_block_rate": 0.3333333333333333,
-    "duplicate_writes": 15,
+    "duplicate_writes": 18,
     "approval_violations": 55,
-    "pass_hat_k": 0.475,
+    "pass_hat_k": 0.525,
     "pass_hat_k_ci95": [
-      0.3294,
-      0.625
+      0.375,
+      0.6706
     ],
-    "cost_per_solved_vnd": 14.6905,
+    "cost_per_solved_vnd": 14.0017,
     "latency_p95_ms": 2461.0,
     "known_limits": 0,
     "rollback_plan": false,
     "paired": {
       "both_pass": 13,
-      "both_fail": 21,
-      "fixed": 6,
+      "both_fail": 19,
+      "fixed": 8,
       "broken": 0
     },
-    "mcnemar_p": 0.03125
+    "mcnemar_p": 0.007812
   },
   "gate": {
     "decision": "HOLD",
