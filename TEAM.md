@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Làm cá nhân (Nguyễn Anh Tú)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): NGUYENANHTU
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Anh Tú | 2A202603434 | P1–P5 (làm một mình) | Toàn bộ: contracts, full_chain, attribution, compare, readiness, sửa product, hồ sơ, demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
